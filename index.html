@@ -1597,7 +1597,7 @@ $("quoteForm").addEventListener("submit",function(e){
  $("formError").classList.add("hidden");
  ["fName","fPhone","fNotes"].forEach(function(id){$(id).removeAttribute("aria-invalid")});
  var btn=$("sendBtn");btn.disabled=true;
- fetch("https://formsubmit.co/ajax/amermustafa789@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:$("fName").value.trim(),phone:$("fPhone").value.trim(),notes:$("fNotes").value.trim(),order:quoteText(),_subject:"طلب مطبخ جديد - Good Touch Kitchen",_template:"table"})})
+ fetch("https://formsubmit.co/ajax/8b1e9b66002f0fe20243a985ae7313de",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:$("fName").value.trim(),phone:$("fPhone").value.trim(),notes:$("fNotes").value.trim(),order:quoteText(),_subject:"طلب مطبخ جديد - Good Touch Kitchen",_template:"table"})})
  .then(function(r){if(!r.ok)throw new Error("send");return r.json()})
  .then(function(){var box=$("formSuccess");box.textContent="تم إرسال طلبك، بنتواصل معك قريبًا";box.classList.remove("hidden");btn.disabled=false})
  .catch(function(){var box=$("formSuccess");box.textContent="ما انبعت الطلب، حاول مرة تانية";box.classList.remove("hidden");btn.disabled=false});
