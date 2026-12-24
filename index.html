@@ -624,6 +624,120 @@ section{padding:48px 0}
  .inline-faq .faq-item p{padding:0 20px 22px!important;font-size:16px}
  #work.work-last{padding:60px 0 76px}
 }
+
+/* ===== final polish: refined navy / gold / cream ===== */
+:root{
+  --navy:#08182f;--navy2:#122a4d;--navy3:#1b3a66;
+  --gold:#c39a1f;--gold2:#e3c56a;--gold3:#f2dfa3;--gold-ink:#7d5f0d;
+  --cream:#fbf7ee;--bg:#f8f2e6;--surface:#fffdf8;--surface2:#f1e8d5;
+  --ink:#0b1d38;--muted:#5d6d82;--line:#e3d7bd;--accent-soft:#f7edd3;
+  --card-shadow:0 16px 38px rgba(8,24,47,.09),0 3px 10px rgba(8,24,47,.05);
+  --lift-shadow:0 24px 52px rgba(8,24,47,.15),0 6px 16px rgba(8,24,47,.07);
+}
+body{background:
+  radial-gradient(900px 520px at 85% -80px,rgba(227,197,106,.28),transparent 62%),
+  radial-gradient(760px 480px at 8% 220px,rgba(18,42,77,.10),transparent 60%),
+  linear-gradient(180deg,#fbf7ee 0%,#f7f0df 46%,#fbf7ee 100%);
+  color:var(--ink);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.material-name,.material-price bdi{letter-spacing:-.015em}
+header{background:linear-gradient(90deg,#061426,#0b2242 58%,#102c52);border-bottom:1px solid rgba(227,197,106,.75);box-shadow:0 12px 32px rgba(6,20,38,.28)}
+.header-in{min-height:70px}
+.brand{font-size:20px;font-weight:800;letter-spacing:.01em}
+.brand span{color:var(--gold2)}
+.intro{padding:72px 0 14px}
+.intro h1{font-size:clamp(40px,6vw,62px);line-height:1.16;font-weight:900;color:var(--navy)}
+.intro h1::before,h2::before{color:var(--gold-ink);letter-spacing:.16em}
+.intro p{font-size:19.5px;line-height:1.8;color:#52657d;max-width:700px}
+.points li{background:rgba(255,253,248,.88);border:1px solid rgba(195,154,31,.42);box-shadow:0 10px 24px rgba(8,24,47,.07);font-weight:800}
+.trust-badge{background:linear-gradient(180deg,#fffdf8,#f8efdb);border-color:rgba(227,215,189,.95);border-radius:20px;box-shadow:var(--card-shadow)}
+.trust-badge i{background:linear-gradient(145deg,var(--gold3),var(--gold2) 48%,var(--gold));box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 8px 18px rgba(195,154,31,.28)}
+section{padding:54px 0}
+h2{font-size:clamp(28px,4vw,36px);line-height:1.25;font-weight:900;color:var(--navy)}
+.sub,.step-panel .step-sub{color:#5d6d82;line-height:1.8}
+#designer{background:linear-gradient(180deg,rgba(255,253,248,.98),rgba(251,247,238,.98));border:1px solid rgba(195,154,31,.34);border-radius:34px;box-shadow:0 34px 84px rgba(8,24,47,.14),inset 0 1px 0 #fff;padding:40px clamp(18px,4vw,46px) 34px}
+#designer>h2{font-size:clamp(30px,4.5vw,38px)}
+.steps{gap:12px}
+.step-btn{background:linear-gradient(180deg,#fffdf8,#f6eedb);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 24px rgba(8,24,47,.06);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,background .18s ease}
+.step-btn:hover{transform:translateY(-2px);border-color:rgba(195,154,31,.65);box-shadow:var(--lift-shadow)}
+.step-btn .num{background:#eee2c8;color:#6b5a22;box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.step-btn.active{background:linear-gradient(180deg,#fff8e6,#f6e8c3);border-color:var(--gold);color:var(--navy);box-shadow:inset 0 0 0 1px rgba(195,154,31,.55),0 16px 34px rgba(195,154,31,.18)}
+.step-btn.active .num{background:linear-gradient(145deg,var(--gold3),var(--gold));color:var(--navy);box-shadow:0 8px 18px rgba(195,154,31,.32)}
+.step-btn.done .num{background:linear-gradient(145deg,var(--navy3),var(--navy));color:var(--gold2)}
+.progress-track{height:11px;background:#eadfc7;box-shadow:inset 0 2px 5px rgba(8,24,47,.14)}
+.progress-track i{background:linear-gradient(90deg,var(--navy),var(--navy3) 42%,var(--gold) 78%,var(--gold2))}
+.progress-label{color:#7a6a3d}
+.step-panel h3{font-size:clamp(24px,3.5vw,29px);font-weight:900;color:var(--navy);line-height:1.3}
+.group-label{color:var(--navy)}
+.group-label::before,.counter-group::before{color:var(--gold)}
+.pick,.door-card,.handle-card,.addon-card,.visit-card,.faq-item,.work-item,.preview-box,.recap,.opening-plan{background:linear-gradient(180deg,#fffdf8,#fbf4e4);border:1px solid rgba(227,215,189,.98);box-shadow:var(--card-shadow)}
+.pick:hover,.door-card:hover,.handle-card:hover,.addon-card:hover{transform:translateY(-4px);border-color:rgba(195,154,31,.72);box-shadow:var(--lift-shadow)}
+.pick[aria-pressed="true"],.door-card[aria-pressed="true"],.handle-card[aria-pressed="true"],.addon-card[aria-pressed="true"],.material-card[aria-pressed="true"]{background:linear-gradient(180deg,#fff7df,#f4e5bd);border-color:var(--gold);box-shadow:inset 0 0 0 2px rgba(195,154,31,.72),0 20px 44px rgba(195,154,31,.18)}
+.material-card{background:linear-gradient(180deg,#fffdf8,#f8efdb);border-radius:24px;min-height:142px;box-shadow:var(--card-shadow)}
+.material-card::before{height:6px;background:linear-gradient(90deg,var(--navy),var(--navy3) 34%,var(--gold) 72%,var(--gold2))}
+.material-name{font-size:22px;font-weight:900;color:var(--navy)}
+.material-price{color:var(--gold-ink)}
+.material-price bdi{font-size:33px;line-height:1.05}
+.material-price small{color:#7b6a3d;letter-spacing:.02em}
+.door-section{background:linear-gradient(180deg,rgba(255,253,248,.96),rgba(247,237,211,.82));border:1px solid rgba(195,154,31,.34);border-radius:28px;box-shadow:inset 0 1px 0 #fff,var(--card-shadow)}
+.door-hint{background:linear-gradient(180deg,#fff8e6,#f6e8c3);border-color:rgba(195,154,31,.72);color:var(--navy);box-shadow:var(--card-shadow)}
+.chip,.opt{background:linear-gradient(180deg,#fffdf8,#f8efdb);border-color:var(--line);box-shadow:0 8px 20px rgba(8,24,47,.05);transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.chip:hover,.opt:hover{transform:translateY(-1px);border-color:rgba(195,154,31,.7);box-shadow:var(--card-shadow)}
+.chip[aria-pressed="true"],.opt[aria-pressed="true"]{background:linear-gradient(145deg,var(--navy3),var(--navy));border-color:var(--navy);color:#fff;box-shadow:0 14px 30px rgba(8,24,47,.24)}
+.btn{background:linear-gradient(145deg,var(--gold2),var(--gold) 58%,#a97f14);color:var(--navy);border:1px solid rgba(125,95,13,.28);box-shadow:0 16px 34px rgba(195,154,31,.34),inset 0 1px 0 rgba(255,255,255,.65);font-weight:900;letter-spacing:.01em;transition:transform .16s ease,box-shadow .16s ease,filter .16s ease}
+.btn:hover{background:linear-gradient(145deg,var(--gold3),var(--gold2) 55%,var(--gold));transform:translateY(-2px);box-shadow:0 22px 44px rgba(195,154,31,.40),inset 0 1px 0 rgba(255,255,255,.75)}
+.btn:active{transform:translateY(0) scale(.99)}
+.btn.ghost{background:rgba(255,253,248,.82);color:var(--navy);border:1.5px solid rgba(8,24,47,.42);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold-ink);box-shadow:0 14px 30px rgba(8,24,47,.10)}
+.btn.work-btn{background:linear-gradient(145deg,var(--navy3),var(--navy));color:#fff;border-color:rgba(227,197,106,.45);box-shadow:0 16px 34px rgba(8,24,47,.26)}
+.btn.work-btn:hover{background:linear-gradient(145deg,#24497c,var(--navy2));border-color:var(--gold2)}
+.wiz-nav{background:rgba(255,253,248,.92);border-color:rgba(195,154,31,.36);box-shadow:0 26px 58px rgba(8,24,47,.20)}
+.preview-box{border-color:rgba(195,154,31,.48);border-radius:30px;box-shadow:0 34px 84px rgba(8,24,47,.18)}
+.preview-head{background:linear-gradient(135deg,#061426,#122a4d 58%,#1b3a66);border-bottom:1px solid rgba(227,197,106,.55)}
+.preview-chips span{background:rgba(255,255,255,.10);border-color:rgba(227,197,106,.38)}
+.price .val{color:var(--gold-ink);font-size:clamp(27px,4vw,34px);font-weight:900}
+.recap{border-radius:24px;overflow:hidden}
+.recap div{background:rgba(255,253,248,.72)}
+.recap div:nth-child(even){background:rgba(247,237,211,.62)}
+.recap div.total{background:linear-gradient(90deg,var(--navy),var(--navy2));color:#fff}
+.start-btn{background:linear-gradient(145deg,var(--gold2),var(--gold) 58%,#a97f14);color:var(--navy);box-shadow:0 20px 44px rgba(195,154,31,.42),inset 0 1px 0 rgba(255,255,255,.65)}
+.start-btn:hover{background:linear-gradient(145deg,var(--gold3),var(--gold2) 55%,var(--gold))}
+.recap .total b{color:var(--gold2);font-size:20px}
+.field input,.field textarea{background:#fffdf8;border-color:var(--line);border-radius:18px;box-shadow:inset 0 2px 6px rgba(8,24,47,.04)}
+.field input:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(195,154,31,.20)}
+.faq-item{border-radius:24px}
+.faq-item summary{color:var(--navy)}
+.faq-item summary::after{background:linear-gradient(145deg,#fff3d2,#ecd58e);color:var(--gold-ink);box-shadow:inset 0 1px 0 #fff}
+.work-item{border-radius:26px}
+.work-item figcaption{color:var(--navy)}
+.visit-card h3{color:var(--gold-ink)}
+footer{background:linear-gradient(90deg,#061426,#0b2242 58%,#102c52);border-top:1px solid rgba(227,197,106,.75)}
+:focus-visible{outline:3px solid rgba(195,154,31,.72);outline-offset:3px}
+@media(max-width:720px){
+  .intro{padding-top:46px}.intro h1{font-size:40px}.intro p{font-size:18px}
+  section{padding:42px 0}#designer{border-radius:26px;padding:28px 16px 24px}
+  .material-card{min-height:126px}.material-price bdi{font-size:30px}
+  .step-btn{border-radius:17px}.wiz-nav{border-radius:26px}
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#071426;--surface:#10233f;--surface2:#162c4d;--ink:#f7efdc;--muted:#b3c0d2;--line:#29456d;--accent-soft:#2b2a20;--card-shadow:0 18px 42px rgba(0,0,0,.42),0 4px 12px rgba(0,0,0,.28);--lift-shadow:0 26px 56px rgba(0,0,0,.52)}
+  body{background:radial-gradient(900px 520px at 85% -80px,rgba(227,197,106,.16),transparent 62%),linear-gradient(180deg,#071426,#0a1a33 48%,#071426)}
+  .intro h1,h2,.step-panel h3,.group-label,.material-name,.faq-item summary,.work-item figcaption{color:#f7efdc}
+  .intro p,.sub,.step-panel .step-sub{color:#b3c0d2}
+  #designer{background:linear-gradient(180deg,#0e213d,#0a1a33);border-color:rgba(227,197,106,.34);box-shadow:0 34px 84px rgba(0,0,0,.5)}
+  .pick,.door-card,.handle-card,.addon-card,.visit-card,.faq-item,.work-item,.preview-box,.recap,.opening-plan,.material-card,.trust-badge,.points li,.chip,.opt,.step-btn{background:linear-gradient(180deg,#12294d,#0e213d);border-color:var(--line);color:var(--ink)}
+  .step-btn.active,.pick[aria-pressed="true"],.door-card[aria-pressed="true"],.handle-card[aria-pressed="true"],.addon-card[aria-pressed="true"],.material-card[aria-pressed="true"]{background:linear-gradient(180deg,#2b2a20,#1d2c46)}
+  .material-price{color:var(--gold2)}.material-price small{color:#cbbd8d}
+  .door-section{background:linear-gradient(180deg,#10233f,#0a1a33)}
+  .door-hint{background:linear-gradient(180deg,#2b2a20,#162c4d);color:var(--ink)}
+  .wiz-nav{background:rgba(14,33,61,.94)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:rgba(247,239,220,.5)}
+  .recap div{background:rgba(16,35,63,.72)}.recap div:nth-child(even){background:rgba(22,44,77,.72)}
+  .field input,.field textarea{background:#0e213d}
+}
+
+.splash .since{display:inline-block;margin:18px 0 0;padding:7px 20px;border:1.5px solid rgba(212,175,55,.85);border-radius:999px;color:#f0d48a;font-size:15px;font-weight:800;letter-spacing:.06em;background:rgba(10,26,51,.45)}
+.intro .since-line{margin:14px 0 0;color:var(--gold-ink,#a97e14);font-size:16px;font-weight:800;letter-spacing:.02em}
+html[lang="en"] .intro .since-line{letter-spacing:.04em}
 </style>
 </head>
 <body>
@@ -637,6 +751,7 @@ section{padding:48px 0}
     <h1>Good Touch <span>Kitchen</span></h1>
     <p class="tag" data-i18n="splashTag">مطبخك على ذوقك</p>
     <p class="desc" data-i18n="splashDesc">خمس خطوات، وسعرك بالملخص.</p>
+    <p class="since" data-i18n="since2021">منذ 2021</p><br>
     <label class="start-btn" id="startBtn" for="startToggle" role="button" tabindex="0" data-i18n="start" onclick="var sp=document.getElementById('splash');if(sp){sp.classList.add('hide');setTimeout(function(){if(sp.parentNode)sp.remove()},600)}document.body.classList.remove('locked')">بدء</label>
     <p class="place" data-i18n="place">الحقوق محفوظة لدى Good Touch Kitchen</p>
   </div>
@@ -657,6 +772,7 @@ section{padding:48px 0}
   <div class="intro">
     <h1 data-i18n="introTitle">صمّم مطبخك بنفسك</h1>
     <p data-i18n="introSub">خمس خطوات، وسعرك بالملخص.</p>
+    <p class="since-line" data-i18n="sinceLine">معرض ومصنع بالعين منذ 2021</p>
     <div class="trust-row" aria-label="مزايا Good Touch Kitchen">
       <div class="trust-badge"><i>✓</i><span>سعر فوري</span></div>
       <div class="trust-badge"><i>◆</i><span>سطح العمل داخل السعر</span></div>
@@ -860,7 +976,7 @@ section{padding:48px 0}
 </main>
 
 <footer>
-  <div class="wrap"><span data-i18n="footer">الحقوق محفوظة لدى Good Touch Kitchen</span></div>
+  <div class="wrap"><span data-i18n="footer">الحقوق محفوظة لدى Good Touch Kitchen — منذ 2021</span></div>
 </footer>
 
 <div class="modal-backdrop hidden" id="inspectModal">
@@ -881,7 +997,7 @@ section{padding:48px 0}
 /* ---------- i18n ---------- */
 var T={
  ar:{splashKicker:"أهلًا فيك عند",splashTag:"مطبخك على ذوقك",
-  splashDesc:"خمس خطوات، وسعرك بالملخص.",
+  splashDesc:"خمس خطوات، وسعرك بالملخص.",since2021:"منذ 2021",sinceLine:"معرض ومصنع بالعين منذ 2021",
   start:"بدء",place:"الحقوق محفوظة لدى Good Touch Kitchen",navDesign:"صمّم مطبخك",
   introTitle:"صمّم مطبخك بنفسك",
   introSub:"خمس خطوات، وسعرك بالملخص.",
@@ -897,7 +1013,7 @@ var T={
   priceNote:"شامل الخزائن والأدراج والسطح والتركيب. النهائي بعد القياس.",
   fName:"الاسم",fNamePh:"اسمك",fPhone:"رقم الهاتف",
   fNotes:"ملاحظات",fNotesPh:"أي شي بدك تخبرنا ياه عن مطبخك",sendBtn:"أرسل الطلب",navWork:"نظرة عن شغل Good Touch Kitchen",workTitle:"نظرة عن شغل Good Touch Kitchen",workSub:"من شغلنا الحقيقي.",workCap1:"مطبخ بيج مع جزيرة وخشب مضلّع",workCap2:"رمادي غامق مع خشب وإضاءة",workCap3:"مطبخ خشبي مع برج أجهزة",workCap4:"أبيض مع سطح عمل أسود",workCap5:"خشب فاتح مع سطح رخامي",callWaLbl:"مكالمات وواتساب",navVisit:"المعرض",visitTitle:"زورونا بالمعرض",visitSub:"شوفوا الخامات والألوان على الطبيعة.",locLbl:"الموقع",locVal:"موقع المعرض – العين",hoursLbl:"أوقات العمل",hours1:"9:00 صباحًا – 1:00 ظهرًا",hours2:"5:00 مساءً – 10:00 مساءً",hoursDays:"جميع أيام الأسبوع ما عدا يوم الجمعة",contactLbl:"تواصل واتساب",
-  footer:"الحقوق محفوظة لدى Good Touch Kitchen",
+  footer:"الحقوق محفوظة لدى Good Touch Kitchen — منذ 2021",
   steps:["الخامة","اللون","سطح العمل","الشكل","الملخص"],prev:"السابق",next:"التالي",toSummary:"للملخص",
   perMeter:"د.إ / متر طولي",water:"مقاومة الماء",heat:"مقاومة الحرارة",bestFor:"مناسب لـ",
   all:"الكل",colorsCount:"لون",samplesCount:"عينة",noResults:"ما في نتائج مطابقة لهالتصفية.",
@@ -921,7 +1037,7 @@ doorType:"نوع الباب",doorHint:"اختار الخامة، وبيطلعو�
   faqMaterialsQ:"شو الخامات المتوفرة للمطابخ؟",faqMaterialsA:"ألمنيوم، ألفا، PVC، MDF وHPL. أسطح كوارتز وبورسلان وجرانيت، وأكثر من 70 لون.",faqOrderQ:"كيف أطلب مطبخي؟",faqOrderA:"صمّم على الموقع وشوف السعر، بعدين ابعت الطلب أو كلّمنا واتساب 0563870746 وبنرتب القياس.",faqShowroomQ:"وين معرض Good Touch Kitchen؟",faqShowroomA:"العين، المنطقة الصناعية النقلة، خلف لولو الصناعية. 9 صباحًا–1 ظهرًا و5–10 مساءً، كل يوم ما عدا الجمعة.",
   meter:"م",currency:"د.إ"},
  en:{splashKicker:"Welcome to",splashTag:"Your kitchen, your taste",
-  splashDesc:"Five steps. Price in the summary.",
+  splashDesc:"Five steps. Price in the summary.",since2021:"Since 2021",sinceLine:"Showroom & factory in Al Ain since 2021",
   start:"Start",place:"All rights reserved by Good Touch Kitchen",navDesign:"Design your kitchen",
   introTitle:"Design your kitchen yourself",
   introSub:"Five steps. Price in the summary.",
@@ -937,7 +1053,7 @@ doorType:"نوع الباب",doorHint:"اختار الخامة، وبيطلعو�
   priceNote:"Cabinets, drawers, countertop, installation included. Final after measurement.",
   fName:"Name",fNamePh:"Your name",fPhone:"Phone number",
   fNotes:"Notes",fNotesPh:"Anything you want to tell us about your kitchen",sendBtn:"Send request",navWork:"A look at Good Touch Kitchen's work",workTitle:"A look at Good Touch Kitchen's work",workSub:"Our real work.",workCap1:"Beige kitchen with island & fluted wood",workCap2:"Dark grey with wood & lighting",workCap3:"Woodgrain kitchen with appliance tower",workCap4:"White with black countertop",workCap5:"Light wood with marble-look countertop",callWaLbl:"Calls & WhatsApp",navVisit:"Showroom",visitTitle:"Visit our showroom",visitSub:"See materials and colors in person.",locLbl:"Location",locVal:"Showroom location – Al Ain",hoursLbl:"Working hours",hours1:"9:00 AM – 1:00 PM",hours2:"5:00 PM – 10:00 PM",hoursDays:"Every day except Friday",contactLbl:"WhatsApp us",
-  footer:"Kitchen showroom & factory, Al Ain. Wardrobes section coming soon.",
+  footer:"Kitchen showroom & factory, Al Ain, since 2021. Wardrobes section coming soon.",
   steps:["Material","Color","Countertop","Shape","Summary"],prev:"Back",next:"Next",toSummary:"To summary",
   perMeter:"AED / linear meter",water:"Water resistance",heat:"Heat resistance",bestFor:"Best for",
   all:"All",colorsCount:"colors",samplesCount:"samples",noResults:"No matches for these filters.",
