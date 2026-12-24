@@ -1489,7 +1489,7 @@ function renderSummary(){
 function applyLang(){
  document.documentElement.lang=state.lang;
  document.documentElement.dir=state.lang==="ar"?"rtl":"ltr";
- document.title=state.lang==="ar"?"Good Touch Kitchen — تصميم مطابخ":"Good Touch Kitchen — Kitchen Designer";
+ document.title=state.lang==="ar"?"تفصيل مطابخ في العين | Good Touch Kitchen — صمم مطبخك وشوف سعره":"Kitchen Design in Al Ain | Good Touch Kitchen";
  document.querySelectorAll("[data-i18n]").forEach(function(el){el.textContent=t(el.getAttribute("data-i18n"))});
  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){el.placeholder=t(el.getAttribute("data-i18n-ph"))});
  document.querySelectorAll("[data-lang-toggle]").forEach(function(el){
