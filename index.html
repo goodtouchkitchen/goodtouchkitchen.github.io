@@ -740,7 +740,7 @@ footer{background:linear-gradient(90deg,#061426,#0b2242 58%,#102c52);border-top:
 .intro .since-line{margin:14px 0 0;color:var(--gold-ink,#a97e14);font-size:16px;font-weight:800;letter-spacing:.02em}
 html[lang="en"] .intro .since-line{letter-spacing:.04em}
 
-/* live preview on every step */
+/* design preview: summary step only (hidden on steps 1-4) */
 .live-preview{position:sticky;top:70px;z-index:30;max-width:940px;margin:0 auto 18px}
 .live-preview .preview-box{border-radius:22px}
 .live-preview .preview-head{padding:10px 16px}
@@ -768,7 +768,7 @@ html[lang="en"] .intro .since-line{letter-spacing:.04em}
  .handle-grid{grid-template-columns:repeat(2,1fr);gap:14px}
  .handle-card{min-height:118px;padding:18px 10px}
 }
-/* summary: one large live preview only; summary shows the plan view, no duplicate kitchen scene */
+/* summary: design preview above + plan view in the summary, no duplicate kitchen scene */
 .summary-plan-preview{margin:0 auto 22px}
 #summaryPlan svg{width:100%;height:auto;display:block}
 </style>
@@ -821,7 +821,7 @@ html[lang="en"] .intro .since-line{letter-spacing:.04em}
     <div class="steps" id="stepsBar"></div>
     <div class="progress-wrap" aria-hidden="true"><div class="progress-track"><i id="progressFill"></i></div><span class="progress-label" id="progressLabel"></span></div>
 
-    <div class="live-preview preview" id="livePreview"><div class="preview-box">
+    <div class="live-preview preview hidden" id="livePreview"><div class="preview-box">
       <div class="preview-head"><b data-i18n="livePreview">معاينة حية — بتتحدث مع كل اختيار</b><div class="preview-chips" id="liveChips"></div></div>
       <div id="liveElevation" role="img" aria-label="Live kitchen preview"></div>
     </div></div>
@@ -2030,6 +2030,8 @@ function renderSteps(){
  document.querySelectorAll("[data-panel]").forEach(function(p){
   p.classList.toggle("hidden",parseInt(p.getAttribute("data-panel"),10)!==state.step);
  });
+ /* Design preview only in the summary (step 5), hidden on steps 1-4. */
+ $("livePreview").classList.toggle("hidden",state.step!==5);
  $("work").classList.toggle("hidden",!(state.step===5&&state.workOpen));
  $("workBtn").style.display=state.step===5?"":"none";
  $("workBtn").setAttribute("aria-expanded",(state.step===5&&state.workOpen)?"true":"false");
