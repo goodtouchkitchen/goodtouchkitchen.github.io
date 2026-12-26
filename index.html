@@ -771,6 +771,9 @@ html[lang="en"] .intro .since-line{letter-spacing:.04em}
 /* summary: design preview above + plan view in the summary, no duplicate kitchen scene */
 .summary-plan-preview{margin:0 auto 22px}
 #summaryPlan svg{width:100%;height:auto;display:block}
+/* subtle shop-name watermark across the summary design preview */
+.preview-stage{position:relative;overflow:hidden}
+.design-watermark{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;pointer-events:none;user-select:none;white-space:nowrap;text-align:center;font-weight:900;letter-spacing:.07em;text-transform:uppercase;font-size:clamp(17px,4.4vw,44px);color:rgba(8,24,47,.15);-webkit-text-stroke:1px rgba(255,255,255,.20);text-shadow:0 1px 0 rgba(255,255,255,.30);transform:rotate(-16deg)}
 </style>
 </head>
 <body>
@@ -823,7 +826,7 @@ html[lang="en"] .intro .since-line{letter-spacing:.04em}
 
     <div class="live-preview preview hidden" id="livePreview"><div class="preview-box">
       <div class="preview-head"><b data-i18n="livePreview">معاينة حية — بتتحدث مع كل اختيار</b><div class="preview-chips" id="liveChips"></div></div>
-      <div id="liveElevation" role="img" aria-label="Live kitchen preview"></div>
+      <div class="preview-stage"><div id="liveElevation" role="img" aria-label="Live kitchen preview"></div><div class="design-watermark" aria-hidden="true">Good Touch Kitchen</div></div>
     </div></div>
     <div class="designer">
       <div>
